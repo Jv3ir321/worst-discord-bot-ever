@@ -1,0 +1,12 @@
+# Ocultar el script con las credenciales
+run.sh
+
+# Ocultar la base de datos local para que no sobreescribas tus datos reales en producción
+bot_data.json
+discordia.log
+gateway.json
+luvi
+# Ocultar binarios locales de luvit (opcional, si los tienes ahí)
+luvit
+lit
+DISCORD_TOKEN.env
